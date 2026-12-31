@@ -1,0 +1,7 @@
+dist/
+*.tmp
+*.log
+*.lnk
+settings.json
+*.jsonl
+.vs/
